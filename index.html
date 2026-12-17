@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Соломія — викладачка та репетиторка з історії</title>
+  <meta name="description" content="Індивідуальні заняття з історії України та всесвітньої історії, підготовка до НМТ, допомога зі шкільною програмою. Онлайн та офлайн.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Forum&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="emblem.svg">
+</head>
+<body>
+
+  <!-- SVG-орнаменти, що повторюються -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="lily" viewBox="0 0 60 60">
+        <path d="M30 56 C30 40 30 28 30 14" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M30 14 C24 8 24 2 30 0 C36 2 36 8 30 14Z" fill="currentColor"/>
+        <path d="M30 22 C20 22 12 16 10 6 C20 6 27 12 30 22Z" fill="currentColor" opacity=".75"/>
+        <path d="M30 22 C40 22 48 16 50 6 C40 6 33 12 30 22Z" fill="currentColor" opacity=".75"/>
+        <path d="M30 40 C22 42 14 38 10 30 C18 28 26 32 30 40Z" fill="currentColor" opacity=".45"/>
+        <path d="M30 40 C38 42 46 38 50 30 C42 28 34 32 30 40Z" fill="currentColor" opacity=".45"/>
+      </symbol>
+      <symbol id="divider" viewBox="0 0 400 40">
+        <path d="M0 20 C60 20 80 4 130 10 C160 14 170 30 200 30 C230 30 240 14 270 10 C320 4 340 20 400 20" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M200 30 C193 22 193 12 200 6 C207 12 207 22 200 30Z" fill="currentColor"/>
+        <circle cx="130" cy="10" r="2.5" fill="currentColor"/>
+        <circle cx="270" cy="10" r="2.5" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="nav" id="top">
+    <div class="nav__inner">
+      <a href="#top" class="logo" aria-label="На початок">
+        <img class="logo__mark" src="emblem.svg" alt="">
+        <span class="logo__text">Історія із Соломією</span>
+      </a>
+      <button class="nav__toggle" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__links">
+        <a href="#about">Про мене</a>
+        <a href="#services">Послуги</a>
+        <a href="#prices">Вартість</a>
+        <a href="#reviews">Відгуки</a>
+        <a href="#contact" class="btn btn--small">Записатися</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__text reveal">
+        <p class="eyebrow">Викладачка · Репетиторка з історії</p>
+        <h1>Історія, яка <em>оживає</em> на кожному уроці</h1>
+        <p class="lead">Привіт! Я Соломія — молода викладачка історії. Допомагаю учням і студентам
+          не зубрити дати, а розуміти причини, наслідки й людей за подіями. Готую до НМТ,
+          підтягую шкільну програму та закохую в предмет.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn">Пробне заняття безкоштовно</a>
+          <a href="#prices" class="btn btn--ghost">Переглянути ціни</a>
+        </div>
+        <ul class="hero__facts">
+          <li><strong>5+</strong><span>років досвіду</span></li>
+          <li><strong>120+</strong><span>учнів</span></li>
+          <li><strong>186</strong><span>середній бал НМТ</span></li>
+        </ul>
+      </div>
+
+      <div class="hero__portrait reveal">
+        <div class="arch">
+          <!-- Замініть цей блок на <img src="photo.jpg" alt="Соломія"> -->
+          <div class="arch__placeholder">
+            <svg class="arch__lily"><use href="#lily"/></svg>
+            <span class="arch__monogram">С</span>
+            <span class="arch__hint">ваше фото</span>
+          </div>
+        </div>
+        <svg class="hero__whiplash" viewBox="0 0 300 500" aria-hidden="true">
+          <path d="M260 10 C120 60 290 180 150 240 C30 290 200 380 60 490" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M280 40 C160 90 300 200 180 260 C70 310 230 400 100 495" fill="none" stroke="currentColor" stroke-width=".8" opacity=".6"/>
+        </svg>
+        <div class="badge">
+          <span>з 2021</span>
+          <small>навчаю історії</small>
+        </div>
+      </div>
+    </section>
+
+    <svg class="divider"><use href="#divider"/></svg>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="section__head reveal">
+        <p class="eyebrow">Про мене</p>
+        <h2>Освіта, досвід і любов до минулого</h2>
+      </div>
+
+      <div class="about__grid">
+        <article class="card card--frame reveal">
+          <svg class="card__icon"><use href="#lily"/></svg>
+          <h3>Де навчаюся</h3>
+          <p>Магістрантка спеціальності «Середня освіта (Історія)». Бакалаврат з історії закінчила
+            з відзнакою. Пишу дослідження з історії України ХХ століття та беру участь у наукових
+            конференціях.</p>
+        </article>
+
+        <article class="card card--frame reveal">
+          <svg class="card__icon"><use href="#lily"/></svg>
+          <h3>Де працюю</h3>
+          <p>Викладаю історію України та всесвітню історію у фаховому коледжі. Паралельно веду
+            приватні заняття онлайн та офлайн для школярів 5–11 класів і студентів.</p>
+        </article>
+
+        <article class="card card--frame reveal">
+          <svg class="card__icon"><use href="#lily"/></svg>
+          <h3>Мій стаж</h3>
+          <p>Понад 5 років репетиторства та 2 роки викладання в навчальному закладі.
+            Пройшла педагогічні практики в школі й коледжі, регулярно підвищую кваліфікацію
+            на курсах з методики та підготовки до НМТ.</p>
+        </article>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="timeline__item">
+          <span class="timeline__year">2021</span>
+          <p>Перші учні — допомога зі шкільною програмою</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__year">2023</span>
+          <p>Систематична підготовка до НМТ, перші 190+ балів</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__year">2024</span>
+          <p>Диплом бакалавра з історії, вступ до магістратури</p>
+        </div>
+        <div class="timeline__item">
+          <span class="timeline__year">2025</span>
+          <p>Викладачка історії у фаховому коледжі</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="section__head reveal">
+        <p class="eyebrow">Послуги</p>
+        <h2>Чим я можу допомогти</h2>
+      </div>
+
+      <div class="services__grid">
+        <article class="service reveal">
+          <span class="service__num">I</span>
+          <h3>Підготовка до НМТ</h3>
+          <p>Повний курс з історії України: теми, дати, персоналії, робота з картами й джерелами,
+            розбір тестів минулих років і пробні тестування.</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__num">II</span>
+          <h3>Шкільна програма</h3>
+          <p>Пояснюю незрозумілі теми, допомагаю з домашніми завданнями, контрольними
+            та підготовкою до ДПА для 5–11 класів.</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__num">III</span>
+          <h3>Олімпіади та МАН</h3>
+          <p>Поглиблене вивчення, робота з історичними джерелами, допомога з написанням
+            наукової роботи та підготовкою до захисту.</p>
+        </article>
+        <article class="service reveal">
+          <span class="service__num">IV</span>
+          <h3>Студентам</h3>
+          <p>Допомога з підготовкою до семінарів, сесії, курсових робіт з історії
+            для студентів коледжів та університетів.</p>
+        </article>
+      </div>
+
+      <div class="how reveal">
+        <h3>Як проходять заняття</h3>
+        <ol class="how__steps">
+          <li><span>01</span>Знайомимось на безкоштовному пробному уроці та визначаємо рівень</li>
+          <li><span>02</span>Складаю індивідуальний план під вашу мету й терміни</li>
+          <li><span>03</span>Займаємось з конспектами, схемами, картами та інтерактивами</li>
+          <li><span>04</span>Відстежуємо прогрес за допомогою тестів і звітів для батьків</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PRICES -->
+    <section class="section prices" id="prices">
+      <div class="section__head reveal">
+        <p class="eyebrow">Вартість</p>
+        <h2>Прозорі ціни без прихованих доплат</h2>
+      </div>
+
+      <div class="prices__grid">
+        <article class="price reveal">
+          <h3>Пробне заняття</h3>
+          <p class="price__value"><span>0</span> грн</p>
+          <p class="price__meta">30 хвилин</p>
+          <ul>
+            <li>Знайомство та діагностика рівня</li>
+            <li>Обговорення цілей</li>
+            <li>План навчання</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost">Записатися</a>
+        </article>
+
+        <article class="price price--featured reveal">
+          <span class="price__tag">Найпопулярніше</span>
+          <h3>Індивідуальне заняття</h3>
+          <p class="price__value"><span>400</span> грн</p>
+          <p class="price__meta">60 хвилин · онлайн або офлайн</p>
+          <ul>
+            <li>Шкільна програма або НМТ</li>
+            <li>Конспекти та матеріали</li>
+            <li>Домашні завдання з перевіркою</li>
+          </ul>
+          <a href="#contact" class="btn">Записатися</a>
+        </article>
+
+        <article class="price reveal">
+          <h3>Курс НМТ</h3>
+          <p class="price__value"><span>3200</span> грн</p>
+          <p class="price__meta">8 занять на місяць</p>
+          <ul>
+            <li>Економія 15% у порівнянні з разовими</li>
+            <li>Щотижневі пробні тести</li>
+            <li>Підтримка в месенджері</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost">Записатися</a>
+        </article>
+      </div>
+
+      <p class="prices__note reveal">Групові заняття (2–4 учні) — <strong>250 грн</strong> з особи за 60 хвилин.
+        Допомога з курсовою роботою — за домовленістю.</p>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews">
+      <div class="section__head reveal">
+        <p class="eyebrow">Відгуки</p>
+        <h2>Що кажуть учні та батьки</h2>
+      </div>
+      <div class="reviews__grid">
+        <blockquote class="review reveal">
+          <p>«Вперше історія стала цікавою! Соломія пояснює так, що все складається в одну
+            картину. На НМТ отримала 192 бали.»</p>
+          <cite>Софія, випускниця</cite>
+        </blockquote>
+        <blockquote class="review reveal">
+          <p>«Син за пів року підтягнув оцінки з 6 до 10. Дуже вдячні за терпіння
+            й регулярні звіти про прогрес.»</p>
+          <cite>Олена, мама учня 8 класу</cite>
+        </blockquote>
+        <blockquote class="review reveal">
+          <p>«Допомогла структурувати курсову й підготуватися до захисту. Чітко, по суті
+            і з підтримкою.»</p>
+          <cite>Максим, студент коледжу</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact__box reveal">
+        <svg class="contact__lily contact__lily--l"><use href="#lily"/></svg>
+        <svg class="contact__lily contact__lily--r"><use href="#lily"/></svg>
+        <p class="eyebrow">Контакти</p>
+        <h2>Запишіться на безкоштовний пробний урок</h2>
+        <p class="lead">Залиште заявку — я зв'яжуся з вами протягом дня
+          й підберемо час для першого заняття.</p>
+
+        <form class="form" id="lead-form" novalidate>
+          <div class="form__field">
+            <label for="f-name">Ваше ім'я *</label>
+            <input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Як до вас звертатися">
+          </div>
+          <div class="form__field">
+            <label for="f-contact">Телефон або Telegram *</label>
+            <input id="f-contact" name="contact" type="text" required placeholder="+380… або @нік">
+          </div>
+          <div class="form__field">
+            <label for="f-goal">Мета занять</label>
+            <select id="f-goal" name="goal">
+              <option>Підготовка до НМТ</option>
+              <option>Шкільна програма</option>
+              <option>Олімпіади та МАН</option>
+              <option>Допомога студенту</option>
+              <option>Інше</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label for="f-grade">Клас / курс</label>
+            <input id="f-grade" name="grade" type="text" placeholder="Напр., 10 клас">
+          </div>
+          <div class="form__field form__field--wide">
+            <label for="f-format">Формат</label>
+            <select id="f-format" name="format">
+              <option>Онлайн</option>
+              <option>Офлайн</option>
+              <option>Не важливо</option>
+            </select>
+          </div>
+          <div class="form__field form__field--wide">
+            <label for="f-msg">Коментар</label>
+            <textarea id="f-msg" name="message" placeholder="Зручний час, побажання, питання…"></textarea>
+          </div>
+          <input class="form__hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="form__submit">
+            <button type="submit" class="btn">Надіслати заявку</button>
+            <p class="form__status" role="status" aria-live="polite"></p>
+            <p class="form__privacy">Дані використовуються лише для зв'язку з вами.</p>
+          </div>
+        </form>
+
+        <p class="contact__or">або напишіть напряму</p>
+        <div class="contact__links">
+          <a href="https://t.me/your_username" class="contact__link">
+            <small>Telegram</small>@your_username
+          </a>
+          <a href="tel:+380000000000" class="contact__link">
+            <small>Телефон / Viber</small>+38 (000) 000-00-00
+          </a>
+          <a href="mailto:hello@example.com" class="contact__link">
+            <small>Email</small>hello@example.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img class="footer__emblem" src="emblem.svg" alt="Емблема «Історія із Соломією»">
+    <svg class="divider divider--light"><use href="#divider"/></svg>
+    <p>© <span id="year"></span> Соломія · Репетиторка з історії</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
